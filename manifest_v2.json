@@ -262,7 +262,7 @@
   "ext": {
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
-      "required": [
+      "recommended": [
         {
           "type": "plugin",
           "id": "SX排行榜"
