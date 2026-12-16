@@ -1,0 +1,213 @@
+{
+  "item": {
+    "id": "com.sxm.sxgames.humanfollow",
+    "restype": "quick_app",
+    "name": "人从众",
+    "description": "# SX游戏世界系列第二款全平台适配优质精品游戏《人从众》正式上架!!!!\n\n**《人从众》**是一款专为**小米手环和手表**打造的休闲跑酷游戏。左右滑动切换跑道，选择数字门壮大队伍，收集金币、躲避机关，挑战强大的首领，冲上奖励阶梯！\n\n强化队伍、解锁个性装扮，还能通过 **SX 排行榜**与其他玩家一较高下。**首次激活后即可离线畅玩**，随时随地开启雪岭冒险！",
+    "preview": [
+      "media/02-过门扩队.webp",
+      "media/04-跳板飞跃.webp",
+      "media/06-冲顶结算.webp",
+      "media/01-雪岭冲刺.webp",
+      "media/03-躲避机关.webp",
+      "media/05-挑战首领.webp",
+      "media/07-营地强化.webp",
+      "media/08-四款装扮.webp",
+      "media/09-三屏适配.webp",
+      "media/10-三大榜单.webp"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/人从众-封面.jpg",
+    "author": [
+      {
+        "name": "bandbbs_874728",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "SX游戏世界QQ群",
+      "url": "https://qm.qq.com/q/zSs59foZIk",
+      "icon": "telegram-logo"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.8",
+      "file_name": "downloads/com.sxm.sxgames.humanfollow.release.1.0.8.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "SX游戏世界第二款精品游戏上线!"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.0.8",
+      "file_name": "downloads/com.sxm.sxgames.humanfollow.release.1.0.8.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "SX游戏世界第二款精品游戏上线!"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.0.8",
+      "file_name": "downloads/com.sxm.sxgames.humanfollow.release.1.0.8.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "SX游戏世界第二款精品游戏上线!"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.0.8",
+      "file_name": "downloads/com.sxm.sxgames.humanfollow.release.1.0.8.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "SX游戏世界第二款精品游戏上线!"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.8",
+      "file_name": "downloads/com.sxm.sxgames.humanfollow.release.1.0.8.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "SX游戏世界第二款精品游戏上线!"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.8",
+      "file_name": "downloads/com.sxm.sxgames.humanfollow.release.1.0.8.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "SX游戏世界第二款精品游戏上线!"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.8",
+      "file_name": "downloads/com.sxm.sxgames.humanfollow.release.1.0.8.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "SX游戏世界第二款精品游戏上线!"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.8",
+      "file_name": "downloads/com.sxm.sxgames.humanfollow.release.1.0.8.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "SX游戏世界第二款精品游戏上线!"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.8",
+      "file_name": "downloads/com.sxm.sxgames.humanfollow.release.1.0.8.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "SX游戏世界第二款精品游戏上线!"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.8",
+      "file_name": "downloads/com.sxm.sxgames.humanfollow.release.1.0.8.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "SX游戏世界第二款精品游戏上线!"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.0.8",
+      "file_name": "downloads/com.sxm.sxgames.humanfollow.release.1.0.8.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "SX游戏世界第二款精品游戏上线!"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.0.8",
+      "file_name": "downloads/com.sxm.sxgames.humanfollow.release.1.0.8.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "SX游戏世界第二款精品游戏上线!"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.0.8",
+      "file_name": "downloads/com.sxm.sxgames.humanfollow.release.1.0.8.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "SX游戏世界第二款精品游戏上线!"
+        }
+      ]
+    },
+    "xmws541": {
+      "version": "1.0.8",
+      "file_name": "downloads/com.sxm.sxgames.humanfollow.release.1.0.8.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "SX游戏世界第二款精品游戏上线!"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.0.8",
+      "file_name": "downloads/com.sxm.sxgames.humanfollow.release.1.0.8.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.8",
+          "content": "SX游戏世界第二款精品游戏上线!"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "required": [
+        {
+          "type": "plugin",
+          "id": "SX排行榜"
+        }
+      ]
+    }
+  }
+}
